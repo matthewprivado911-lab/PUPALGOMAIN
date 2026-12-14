@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PUP Algo Lab</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>PUP Algo Lab</h1>
+  <p>Watch nine sorting and searching algorithms run one step at a time.</p>
+  <div id="who" hidden><span id="whoTxt"></span><button id="exp">Save account file</button><button id="out">Sign out</button></div>
+</header>
+<section id="team">
+  <h2>Our group</h2>
+  <p>Click a photo to upload a profile picture. Edit the names and roles, and add or remove members.</p>
+  <div id="mem"></div>
+  <button id="addM">Add member</button>
+</section>
+
+<div class="app">
+  <nav id="nav" aria-label="Algorithms"></nav>
+  <main>
+    <section class="info">
+      <h2 id="nm"></h2>
+      <p id="ds"></p>
+      <dl id="cx"></dl>
+    </section>
+    <section class="stage">
+      <div id="bars" aria-hidden="true"></div>
+      <p id="msg" aria-live="polite"></p>
+      <p id="aux"></p>
+      <p class="legend"><i class="cmp"></i>Comparing <i class="swp"></i>Swapping / writing <i class="piv"></i>Pivot <i class="done"></i>Sorted / found <i class="out"></i>Out of range</p>
+    </section>
+    <section class="ctl">
+      <button id="play">Play</button>
+      <button id="stp">Step</button>
+      <button id="rst">Reset</button>
+      <button id="new">New array</button>
+      <label>Size <input id="sz" type="range" min="5" max="40" value="16"></label>
+      <label>Speed <input id="sp" type="range" min="1" max="10" value="6"></label>
+      <label id="tgw">Target <input id="tg" type="number" min="1" max="99"></label>
+      <label class="wide">Your own numbers <input id="own" placeholder="e.g. 42, 7, 19, 3"><button id="app">Use</button></label>
+      <span>Steps: <b id="cnt">0</b></span>
+    </section>
+  </main>
+</div>
+<div id="auth" class="ov">
+  <form id="authF" class="card" novalidate>
+    <div class="tabs"><button type="button" id="tIn" class="on">Sign in</button><button type="button" id="tUp">Create account</button></div>
+    <label>Name <input id="aName" maxlength="40" autocomplete="username"></label>
+    <label>Password <input id="aPw" type="password" autocomplete="current-password"></label>
+    <label class="show"><input id="aShow" type="checkbox"> Show password</label>
+    <div class="up" hidden>
+      <label>Confirm password <input id="aPw2" type="password" autocomplete="new-password"></label>
+      <label>Birthday <input id="aBday" type="date"></label>
+      <label>Age <input id="aAge" readonly placeholder="Filled in from your birthday"></label>
+      <label>Gender
+        <select id="aGen"><option value="">Choose one</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Prefer not to say</option></select>
+      </label>
+    </div>
+    <p id="aErr" class="err" role="alert"></p>
+    <button class="go" id="aGo">Sign in</button>
+    <label class="imp">Using another device? Load your account file <input id="aImp" type="file" accept=".json,application/json"></label>
+  </form>
+</div>
+<div id="wel" class="ov" hidden>
+  <div class="card">
+    <h2 id="wTitle"></h2>
+    <p id="wInfo"></p>
+    <button id="wGo" class="go">Start exploring</button>
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -40,3 +40,10 @@ ACCOUNTS, PASSWORD AND GROUP MEMBERS
 - The file contains your group photos unencrypted. Keep it private.
 - Open the site with Live Server (127.0.0.1) or localhost; passwords need a secure page.
 - True automatic sync between devices needs an online database (e.g. Firebase).
+
+START ANIMATION AND OPENING THE WEBSITE
+- The page opens with a moving bubble-sort animation. Press Start (or Enter) to continue.
+- Open the folder and double-click index.html. The website opens right away.
+- Accounts are stored per web address. If you open index.html by double-click, it is a
+  different address from Live Server (127.0.0.1:5500), so use "Load your account file"
+  to bring your account over, or keep using the same way of opening it every time.
